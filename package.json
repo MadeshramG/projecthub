@@ -1,0 +1,18 @@
+{
+  "name": "projecthub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ProjectHub - MERN Student Project Collaboration and Opportunity Management Platform",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix server install --omit=dev && npm --prefix client install && npm --prefix client run build",
+    "start": "node server/server.js",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "seed:admin": "npm --prefix server run seed:admin",
+    "test:integration": "npm --prefix server run test:integration"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
